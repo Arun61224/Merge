@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Upload Popup</title>
+    <link rel="stylesheet" href="styles.css"> </head>
+<body>
+
+    <button id="openModalBtn">Upload Files</button>
+
+    <div id="fileUploadModal" class="modal">
+        
+        <div class="modal-content">
+            
+            <span class="close-btn">&times;</span> <h2>Upload Your TXT Files</h2>
+            
+            <form id="uploadForm">
+                <p>Select multiple files (up to 50 files):</p>
+                <input type="file" id="fileInput" name="files" multiple accept=".txt">
+                <button type="submit">Start Merge & Compress</button>
+            </form>
+            
+            <div id="fileList"></div> <div id="statusMessage" style="margin-top: 15px;"></div> <div id="downloadArea" style="margin-top: 20px;"></div> </div>
+    </div>
+
+    <script src="script.js"></script> </body>
+</html>
